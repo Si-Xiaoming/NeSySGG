@@ -33,9 +33,5 @@ Scene graph generation (SGG) converts an image into a structured representation 
 The link of the paper will be updated after the paper is published.
 
 
-## Citation
 
-If you find UCS-Bench or DirectMe useful, please cite our work:
-
-The bibtex will be updated after the paper is published.
 
